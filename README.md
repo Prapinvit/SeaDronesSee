@@ -211,8 +211,8 @@ Training results, evaluation metrics, and figures are saved in the notebook.
 
 - [GitHub Repository](https://github.com/Prapinvit/SeaDronesSee)
 - [Training Notebook (GitHub)](notebooks/seadronessee-person-in-water-detection.ipynb)
-- Kaggle Notebook: Pending public link
-- Streamlit Application: Pending verified link
+- [Kaggle Notebook](https://www.kaggle.com/code/prapinvitsanamontre/seadronessee-person-in-water-detection)
+- [Live Streamlit Application](https://seadronesee-neural-duo.streamlit.app/)
 - [Zenodo DOI](https://doi.org/10.5281/zenodo.25542742)
 - [Release v1.0.0](https://github.com/Prapinvit/SeaDronesSee/releases/tag/v1.0.0)
 
