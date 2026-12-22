@@ -1,6 +1,6 @@
 
 # Detecting People in Water from Drone Imagery
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542742.svg)](https://doi.org/10.5281/zenodo.25542742)
 ## Project Information
 
 - **Team:** Neural Duo
