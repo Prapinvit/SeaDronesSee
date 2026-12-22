@@ -1,0 +1,4 @@
+Split,Images,Label files
+train,21283,21283
+valid,6874,6874
+test,3279,3279

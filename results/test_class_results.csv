@@ -1,0 +1,16 @@
+Model,Class,Precision,Recall,AP50,AP50-95
+Model A - Baseline,boat,0.5812,0.5889,0.5581,0.2956
+Model A - Baseline,buoy,0.7556,0.3201,0.4668,0.24
+Model A - Baseline,jetski,0.3186,0.2151,0.1655,0.0865
+Model A - Baseline,life_saving_appliances,0.0,0.0,0.0,0.0
+Model A - Baseline,swimmer,0.3129,0.4374,0.2669,0.088
+Model B - Augmented,boat,0.674,0.5177,0.5928,0.3374
+Model B - Augmented,buoy,0.7861,0.4117,0.5291,0.2848
+Model B - Augmented,jetski,0.34,0.3871,0.3038,0.1732
+Model B - Augmented,life_saving_appliances,0.0,0.0,0.0,0.0
+Model B - Augmented,swimmer,0.615,0.4838,0.4247,0.1391
+Model C - Scratch,boat,0.4296,0.4313,0.364,0.1526
+Model C - Scratch,buoy,0.6642,0.2266,0.3296,0.1566
+Model C - Scratch,jetski,0.0544,0.086,0.0279,0.0112
+Model C - Scratch,life_saving_appliances,0.0,0.0,0.0,0.0
+Model C - Scratch,swimmer,0.1795,0.2856,0.1209,0.033

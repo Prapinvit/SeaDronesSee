@@ -1,0 +1,4 @@
+Model,Precision,Recall,mAP50,mAP50-95
+Model A - Baseline,0.3937,0.3123,0.2915,0.142
+Model B - Augmented,0.483,0.3601,0.3701,0.1869
+Model C - Scratch,0.2655,0.2059,0.1685,0.0707

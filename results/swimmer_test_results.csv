@@ -1,0 +1,4 @@
+Model,Class,Precision,Recall,AP50,AP50-95
+Model A - Baseline,swimmer,0.3129,0.4374,0.2669,0.088
+Model B - Augmented,swimmer,0.615,0.4838,0.4247,0.1391
+Model C - Scratch,swimmer,0.1795,0.2856,0.1209,0.033
